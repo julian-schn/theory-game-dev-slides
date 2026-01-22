@@ -261,6 +261,92 @@ These markdown files can be used for:
 - Understanding game development fundamentals
 - Exploring specific topics in depth
 
+## Creating Flashcards with MDAnki
+
+This repository is structured to work with [MDAnki](https://github.com/ashlinchak/mdanki), a tool that converts Markdown files to Anki flashcard decks.
+
+### Installation
+
+```bash
+npm install -g mdanki
+```
+
+### Card Structure
+
+MDAnki expects flashcards in the following formats:
+
+**Simple Q&A (using `##` headings):**
+```markdown
+## What is a game engine?
+
+A software framework designed for the creation and development of video games.
+It provides reusable components like rendering, physics, and input handling.
+```
+
+**Multi-line questions (using `%` separator):**
+```markdown
+## SIMD
+
+What does this acronym stand for and what is its purpose in game development?
+
+%
+
+Single Instruction, Multiple Data - a parallel computing technique that allows
+processors to perform the same operation on multiple data points simultaneously,
+commonly used for vector and matrix operations in game engines.
+```
+
+**Adding tags:**
+```markdown
+## What is depth buffering?
+
+A technique to determine which objects are visible by storing depth values
+for each pixel to prevent rendering objects behind other objects.
+
+[#rendering](#) [#graphics](#) [#3d](#)
+```
+
+### Converting to Anki
+
+**Convert a single lecture:**
+```bash
+mdanki slides/ToGD_01_Game_Genres.md decks/game_genres.apkg
+```
+
+**Convert all lectures:**
+```bash
+mdanki slides/ decks/theory_of_game_dev.apkg --deck "Theory of Game Development"
+```
+
+**Using custom styling:**
+```bash
+mdanki slides/ decks/theory_of_game_dev.apkg --config anki-config.json
+```
+
+### Tips for Creating Good Flashcards
+
+1. **Keep questions focused** - Each card should test one concept
+2. **Use the `%` separator** for questions that need context or setup
+3. **Add tags** to organize by topic (e.g., `[#rendering]`, `[#VR]`, `[#business]`)
+4. **Include code examples** with syntax highlighting:
+   ```cpp
+   // Code will be syntax highlighted in Anki
+   Vector3 position = transform.position;
+   ```
+5. **Use images** by referencing image files:
+   ```markdown
+   ![GPU Pipeline Diagram](resources/gpu_pipeline.png)
+   ```
+
+### Recommended Flashcard Topics
+
+Based on the lecture content, consider creating flashcards for:
+- **Terminology and definitions** (game genres, technical terms)
+- **Hardware specifications** (VR latency requirements, GPU architectures)
+- **Algorithms and formulas** (Euler integration, Phong lighting model)
+- **Architectural patterns** (ECS, component-based design, game loop styles)
+- **Industry knowledge** (rating systems, business models, development roles)
+
 ---
 
 *Transcribed from Theory of Game Development lecture slides*
