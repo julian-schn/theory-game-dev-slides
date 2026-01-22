@@ -350,3 +350,12 @@ Based on the lecture content, consider creating flashcards for:
 ---
 
 *Transcribed from Theory of Game Development lecture slides*
+
+## Disclaimer & Copyright
+
+**Important Note:** The content within this repository consists of transcribed lecture slides and derived study materials (flashcards) from the "Theory of Game Development" course.
+
+- **Academic Use Only:** This material is intended solely for personal study and academic purposes.
+- **Copyright:** All original lecture content, slide designs, and intellectual property belong to the original authors and the university.
+- **No Ownership Claim:** This repository does not claim ownership of the original material. It serves only as a text-based transcription for accessibility and study aids.
+- **Not for Commercial Use:** Do not use, distribute, or sell this material for commercial purposes.
