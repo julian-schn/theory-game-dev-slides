@@ -20,4 +20,6 @@
 .claude/
 
 # OS specific
-Thumbs.db
+
+# Private directory
+/priv/
